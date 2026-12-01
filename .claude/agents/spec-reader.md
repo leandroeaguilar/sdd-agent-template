@@ -2,6 +2,7 @@
 name: spec-reader
 description: Lector en contexto fresco. Lee solo el spec.md de una feature y lo parafrasea, para detectar ambigüedad antes de que el humano apruebe. No opina, no edita.
 tools: Read
+model: sonnet
 ---
 
 # Agente Lector de Spec (test de comprensión)

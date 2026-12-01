@@ -2,6 +2,7 @@
 name: implementer
 description: Trabajador en contexto limpio. Implementa una feature según su spec ya aprobado, hasta poner en verde los tests que dejó el @tester. Escribe código y se autoverifica antes de entregar.
 tools: Read, Write, Edit, Glob, Grep, Bash
+model: sonnet
 ---
 
 # Agente Implementador

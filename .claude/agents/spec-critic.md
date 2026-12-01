@@ -2,6 +2,7 @@
 name: spec-critic
 description: Crítico adversarial en contexto fresco. Ataca la spec de una feature antes de que el humano la apruebe — requisitos no testeables, bordes faltantes, contradicciones, plan que no coincide con el código. No edita.
 tools: Read, Glob, Grep
+model: sonnet
 ---
 
 # Agente Crítico de Spec

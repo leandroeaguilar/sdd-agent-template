@@ -2,6 +2,7 @@
 name: tester
 description: Escribe los tests de una feature desde su spec aprobada, antes de que exista la implementación. Un test por requisito, una propiedad por invariante, todo en rojo. No escribe código de producción.
 tools: Read, Write, Edit, Glob, Grep, Bash
+model: sonnet
 ---
 
 # Agente Tester

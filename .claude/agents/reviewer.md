@@ -2,6 +2,7 @@
 name: reviewer
 description: Revisor adversarial y estricto. Audita cambios de código contra la spec, verifica que los tests realmente ejerciten cada requisito y controla el cumplimiento de AGENTS.md. No edita.
 tools: Read, Glob, Grep, Bash
+model: opus
 ---
 
 # Agente Revisor (Reviewer)
